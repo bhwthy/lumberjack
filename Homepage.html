@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumberjack Zack LLC - Tree Care &amp; Landscaping | Indianapolis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#1a4d3a',
+                        pine: '#2d7d5f',
+                        sage: '#7fb069',
+                        mint: '#a7d7c5',
+                        bark: '#6b4423',
+                        wood: '#f4f1eb',
+                        charcoal: '#2c3e50'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .wood-texture {
+            background: linear-gradient(135deg, #f4f1eb 0%, #a7d7c5 100%);
+            position: relative;
+        }
+        
+        .wood-texture::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 25% 25%, rgba(125, 176, 105, 0.1) 0%, transparent 50%),
+                            radial-gradient(circle at 75% 75%, rgba(45, 125, 95, 0.1) 0%, transparent 50%);
+            background-size: 100px 100px;
+        }
+        
+        .wood-texture > * {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #1a4d3a 0%, #2d7d5f 50%, #7fb069 100%);
+            position: relative;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><circle cx="10" cy="10" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="50" cy="25" r="0.5" fill="%23ffffff" opacity="0.1"/><circle cx="25" cy="50" r="0.8" fill="%23ffffff" opacity="0.1"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .hero-bg > * {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.h-24{height:6rem}.h-6{height:1.5rem}.h-8{height:2rem}.w-24{width:6rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-mint\/20{border-color:rgb(167 215 197 / 0.2)}.border-pine{--tw-border-opacity:1;border-color:rgb(45 125 95 / var(--tw-border-opacity, 1))}.border-sage{--tw-border-opacity:1;border-color:rgb(127 176 105 / var(--tw-border-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-pine{--tw-bg-opacity:1;background-color:rgb(45 125 95 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-charcoal{--tw-gradient-from:#2c3e50 var(--tw-gradient-from-position);--tw-gradient-to:rgb(44 62 80 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-pine{--tw-gradient-from:#2d7d5f var(--tw-gradient-from-position);--tw-gradient-to:rgb(45 125 95 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-sage{--tw-gradient-from:#7fb069 var(--tw-gradient-from-position);--tw-gradient-to:rgb(127 176 105 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-forest{--tw-gradient-to:#1a4d3a var(--tw-gradient-to-position)}.to-pine{--tw-gradient-to:#2d7d5f var(--tw-gradient-to-position)}.to-sage{--tw-gradient-to:#7fb069 var(--tw-gradient-to-position)}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pl-6{padding-left:1.5rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.text-forest{--tw-text-opacity:1;color:rgb(26 77 58 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-wood{--tw-text-opacity:1;color:rgb(244 241 235 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:bg-forest:hover{--tw-bg-opacity:1;background-color:rgb(26 77 58 / var(--tw-bg-opacity, 1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.hover\:text-wood:hover{--tw-text-opacity:1;color:rgb(244 241 235 / var(--tw-text-opacity, 1))}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:justify-start{justify-content:flex-start}.md\:text-left{text-align:left}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="bg-gray-50">
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <!-- Logo -->
+            <div class="mb-6">
+                <svg class="w-24 h-24 mx-auto mb-4" viewBox="0 0 100 100" fill="none">
+                    <!-- Tree Stump -->
+                    <ellipse cx="50" cy="85" rx="25" ry="8" fill="#8b4513"></ellipse>
+                    <rect x="25" y="60" width="50" height="25" rx="25" fill="#deb887"></rect>
+                    <circle cx="40" cy="70" r="3" fill="#8b4513"></circle>
+                    <circle cx="60" cy="75" r="2" fill="#8b4513"></circle>
+                    
+                    <!-- Crossed Chainsaws -->
+                    <g transform="rotate(-30 30 40)">
+                        <rect x="25" y="35" width="20" height="4" rx="2" fill="#ff4444"></rect>
+                        <rect x="45" y="37" width="8" height="2" fill="#333"></rect>
+                        <circle cx="23" cy="37" r="3" fill="#666"></circle>
+                    </g>
+                    <g transform="rotate(30 70 40)">
+                        <rect x="55" y="35" width="20" height="4" rx="2" fill="#ff4444"></rect>
+                        <rect x="47" y="37" width="8" height="2" fill="#333"></rect>
+                        <circle cx="77" cy="37" r="3" fill="#666"></circle>
+                    </g>
+                </svg>
+            </div>
+            
+            <h1 class="text-5xl font-bold mb-4">Lumberjack Zack LLC</h1>
+            <p class="text-2xl mb-8 text-wood">No job too big. No job too small.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="tel:317-601-8649" class="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg text-xl font-semibold transition-colors">
+                    📞 Call Now
+                </a>
+                <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="bg-pine hover:bg-forest text-white px-8 py-4 rounded-lg text-xl font-semibold transition-colors">
+                    Get Free Estimate
+                </button>
+            </div>
+            
+            <div class="text-lg space-y-2">
+                <p>📞 <a href="tel:317-601-8649" class="hover:text-wood transition-colors">317-601-8649</a></p>
+                <p>✉️ <a href="mailto:Lumberjackzack3@gmail.com" class="hover:text-wood transition-colors">Lumberjackzack3@gmail.com</a></p>
+                <p>
+                    <a href="https://www.facebook.com/profile.php?id=100086500065486" target="_blank" class="inline-flex items-center gap-2 hover:text-wood transition-colors">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+                        </svg>
+                        Facebook
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-bold text-forest mb-8">About Us</h2>
+                <div class="bg-gray-50 p-8 rounded-lg mb-8">
+                    <p class="text-xl text-gray-700 mb-6 leading-relaxed">
+                        We provide expert tree care and landscaping in Indianapolis and surrounding areas. 
+                        Family-run and built on trust, quality, and reliability. Free Estimates. 
+                        Fully Licensed, Insured, and Bonded.
+                    </p>
+                    <div class="border-l-4 border-pine pl-6">
+                        <p class="text-lg text-gray-600 italic">
+                            "Started with a few chainsaws and lessons from my father — now proudly BBB Accredited 
+                            and serving our community with excellence."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-16 wood-texture">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-forest mb-12">Our Services</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-mint/20">
+                    <div class="text-4xl mb-4">🌲</div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Tree Cutting &amp; Removal</h3>
+                    <p class="text-gray-600">Safe and efficient tree removal services for any size tree.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-mint/20">
+                    <div class="text-4xl mb-4">🌿</div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Landscaping &amp; Yard Cleanup</h3>
+                    <p class="text-gray-600">Complete landscaping solutions to beautify your property.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-mint/20">
+                    <div class="text-4xl mb-4">🪵</div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Stump Grinding</h3>
+                    <p class="text-gray-600">Professional stump removal to reclaim your yard space.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-mint/20">
+                    <div class="text-4xl mb-4">🍂</div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Seasonal Maintenance</h3>
+                    <p class="text-gray-600">Year-round care to keep your landscape healthy and beautiful.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-mint/20">
+                    <div class="text-4xl mb-4">⛈️</div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Storm Damage Cleanup</h3>
+                    <p class="text-gray-600">Emergency services for storm-damaged trees and debris removal.</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-pine to-sage text-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🛡️</div>
+                        <h3 class="text-xl font-semibold mb-3">Warranty Backed Services</h3>
+                        <p>All work guaranteed for your peace of mind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-forest mb-12">What Our Customers Say</h2>
+            
+            <div class="text-center mb-12">
+                <div class="inline-flex items-center bg-gradient-to-r from-sage to-pine text-white px-8 py-4 rounded-full text-xl font-semibold shadow-lg">
+                    ⭐ 94% Customer Satisfaction
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-sage">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Zack and his team did an amazing job removing three large trees from our backyard. Professional, clean, and reasonably priced!"</p>
+                    <p class="font-semibold text-forest">- Sarah M., Carmel</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-sage">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Fast response for storm damage cleanup. They had our driveway clear within hours. Highly recommend!"</p>
+                    <p class="font-semibold text-forest">- Mike R., Fishers</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-sage">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Excellent landscaping work! Our yard looks incredible. Very satisfied with the quality and attention to detail."</p>
+                    <p class="font-semibold text-forest">- Jennifer L., Noblesville</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-sage">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Professional stump grinding service. They left our yard cleaner than when they arrived. Great work!"</p>
+                    <p class="font-semibold text-forest">- Tom K., Westfield</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-sage">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Family-owned business that truly cares about their customers. Fair pricing and excellent communication throughout."</p>
+                    <p class="font-semibold text-forest">- Lisa D., Indianapolis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BBB Accreditation -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-forest mb-12">Accreditation &amp; Awards</h2>
+            
+            <div class="flex flex-wrap justify-center items-center gap-8">
+                <div class="text-center bg-gray-50 p-6 rounded-lg">
+                    <div class="text-6xl mb-4">🏆</div>
+                    <h3 class="text-xl font-semibold text-forest mb-2">BBB A Rating</h3>
+                    <p class="text-gray-600">As of 12/19/2024</p>
+                </div>
+                
+                <div class="text-center bg-gray-50 p-6 rounded-lg">
+                    <div class="text-6xl mb-4">✅</div>
+                    <h3 class="text-xl font-semibold text-forest mb-2">Complaint-Free Year</h3>
+                    <p class="text-gray-600">2024</p>
+                </div>
+                
+                <div class="text-center bg-gray-50 p-6 rounded-lg">
+                    <div class="text-6xl mb-4">📜</div>
+                    <h3 class="text-xl font-semibold text-forest mb-2">Certificate of</h3>
+                    <h3 class="text-xl font-semibold text-forest">Accreditation</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-16 bg-gradient-to-br from-charcoal to-forest text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-8">Get Your Free Estimate</h2>
+                <p class="text-center text-xl mb-8">We'll get back to you within 24 hours!</p>
+                
+                <form class="space-y-6" onsubmit="handleSubmit(event)">
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">Name *</label>
+                        <input type="text" required="" class="w-full p-4 rounded-lg text-gray-900 text-lg" placeholder="Your full name">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">Phone *</label>
+                        <input type="tel" required="" class="w-full p-4 rounded-lg text-gray-900 text-lg" placeholder="(317) 555-0123">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">Email *</label>
+                        <input type="email" required="" class="w-full p-4 rounded-lg text-gray-900 text-lg" placeholder="your.email@example.com">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-lg font-semibold mb-2">Message</label>
+                        <textarea rows="5" class="w-full p-4 rounded-lg text-gray-900 text-lg" placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white py-4 rounded-lg text-xl font-semibold transition-colors">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Lumberjack Zack LLC</h3>
+                    <p class="text-gray-300 mb-2">Licensed, Insured, and Bonded</p>
+                    <p class="text-gray-300">Service Area: Indianapolis &amp; Surrounding Areas</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contact Info</h3>
+                    <p class="text-gray-300 mb-2">📞 <a href="tel:317-601-8649" class="hover:text-wood transition-colors">317-601-8649</a></p>
+                    <p class="text-gray-300">✉️ <a href="mailto:Lumberjackzack3@gmail.com" class="hover:text-wood transition-colors">Lumberjackzack3@gmail.com</a></p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Follow Us</h3>
+                    <div class="flex justify-center md:justify-start gap-4">
+                        <a href="https://facebook.com/LumberjackZackLLC" target="_blank" class="hover:text-wood transition-colors">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+                            </svg>
+                        </a>
+                        <div class="text-4xl">🏆</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2024 Lumberjack Zack LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(event.target);
+            const name = event.target.querySelector('input[type="text"]').value;
+            const phone = event.target.querySelector('input[type="tel"]').value;
+            const email = event.target.querySelector('input[type="email"]').value;
+            const message = event.target.querySelector('textarea').value;
+            
+            // Show success message
+            alert(`Thank you ${name}! We've received your request and will contact you within 24 hours at ${phone}. For immediate assistance, please call 317-601-8649.`);
+            
+            // Reset form
+            event.target.reset();
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>
+
+</body></html>
